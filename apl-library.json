@@ -1,20 +1,20 @@
 {
-  "name": "darker",
-  "package": "darker",
-  "version": "1.0.0",
-  "title": "مكتبة darker — مكتبة darker للغة APL للغة APL",
-  "description": "مكتبة darker للغة APL. كلمات عربية للغة APL تلف حزمة darker.",
-  "entry": "darker_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "darker"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "darker"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-darker"
+ "name": "darker",
+ "package": "darker",
+ "version": "1.0.0",
+ "title": "مكتبة darker للغة APL",
+ "description": "مكتبة darker للغة APL. كلمات عربية للغة APL تلف حزمة darker.",
+ "entry": "darker_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "darker"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "darker"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-darker"
 }
