@@ -3,7 +3,7 @@
  "package": "darker",
  "version": "1.0.0",
  "title": "مكتبة darker للغة APL",
- "description": "مكتبة darker للغة APL. كلمات عربية للغة APL تلف حزمة darker.",
+ "description": "تنسيق Black على الأجزاء المتغيرة فقط بأسماء عربية: أنماط الإخراج والفرق.",
  "entry": "darker_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
